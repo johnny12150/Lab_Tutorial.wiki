@@ -1,7 +1,7 @@
 ## Catalina
 如果從Mojave(包含以前升級上來)，Anaconda的環境會被換位置
 
-從原本`/anaconda3`移到`/Users/sujianwen/anaconda3`
+從原本`/anaconda3`移到`/Users/你的使用者名稱/anaconda3`
 
 **注意以下有幾個檔案內的路徑需要修正**
 
